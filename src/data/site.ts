@@ -4,7 +4,7 @@ export const SITE = {
   waDisplay: "+62 822-4118-8578",
   email: "lapakkaryaofficial@gmail.com",
   // e-book katalog (flipbook Heyzine). Kosong = tampil "sedang disiapkan".
-  catalogUrl: "https://heyzine.com/flip-book/e84505cfb6.html",
+  catalogUrl: "https://heyzine.com/flip-book/23a59c73c7.html",
   instagram: "https://www.instagram.com/lapakkarya/",
   instagramHandle: "@lapakkarya",
   address:
